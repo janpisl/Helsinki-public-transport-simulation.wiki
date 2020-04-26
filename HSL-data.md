@@ -16,13 +16,13 @@ HSL provides separately datasets containing locations of stops and geometries of
 Can be downloaded in multiple formats (e.g. csv, shp, geoJSON...) directly from HSL site, or accessed through data API (CSV, Helsinki Region Infoshare).
 
 ### Data format description
-These are only available in Finnish. The fields in stop data contain
+These are only available in Finnish. The fields in stop data (points) contain
 * Stop ids
 * Stop locations
 * Stop names
 * What kind of vehicle (bus/tram/etc.) uses this stop
 
-And the route data contains
+And the route data (shapes of the routes) contains as attributes
 * Route number
 * The direction of the route (from/to Helsinki/East)
 * What kind of vehicle uses this route
