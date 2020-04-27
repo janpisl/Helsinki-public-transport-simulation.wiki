@@ -1,3 +1,5 @@
+Relevant parts (road geometries, speed limits, traffic lights and zebra crossings) of this information seem to be available also in OSM.
+
 ## Availability
 Can be downloaded as shapefiles or accessed via WFS-interface. FTIA (Finnish Transportation Infrastructure Agency) recommends to download the data, because "interface is not meant to be used in applications".
 
