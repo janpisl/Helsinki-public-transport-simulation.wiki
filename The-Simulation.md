@@ -11,14 +11,14 @@
     - buffer x meters around roads
     - buffer x meters around other vehicles? Maybe as a later feature
     - someting with congestions data?
-2. Get vehicle current posiotion
+2. Get vehicle current position (single point)
     - first position can be from real-time api
 3. Make point-in-polygon check for the vehicle for each travelavility layer
-    -(eg geopandas `geometry.iswithin(point, polygons)`
+    - eg. geopandas `geometry.iswithin(point, polygons)`
     - if travelability is a raster layer, check pixel value
     - get the travel slowness based on the travelability of the polygons that we are inside of
 4. estimate travel distance within N unit of time.
-5. get the route geometry (polyline)
+5. get the route geometry (linestirng)
 6. calculate next position given the current position and the route geometry
     - probably some "distance along line" function
 7. Goto 3
