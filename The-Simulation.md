@@ -21,6 +21,7 @@
 4. estimate travel distance within N unit of time.
 5. get the route geometry (polyline)
 6. calculate next position given the current position and the route geometry
+    - probably some "distance along line" function
 7. Goto 3
 
 
