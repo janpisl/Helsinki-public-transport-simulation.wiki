@@ -3,7 +3,6 @@
 
 # Concept A
 
-**TODO** this train of thought is not complete..
 
 
 1. Make a series of 'travelability' vector layers (polygons (or raster))
