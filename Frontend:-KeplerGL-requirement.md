@@ -24,8 +24,11 @@ One GeoJSON file can contain **any number of agents**:
 e.g.
 
 --- {"type":"Feature","geometry":{"type":"LineString","coordinates":[[145.0965,-37.9688,121.92,1567557180],[145.0938,-37.9596,213.36,1567557200],[145.0831,-37.957...}
+
 --- {"type":"Feature","geometry":{"type":"LineString","coordinates":[[145.0995,-37.977,83.82,1567559980],[145.0952,-37.9728,190.5,1567560000],[145.0906,-37.9695,274.32,1567560020],...}
+
 --- {"type":"Feature","geometry":{"type":"LineString","coordinates":[[152.7055,-26.2365,342.9,1567555200],[152.698,-26.2401,312.42,1567555220],[152.6927,-26.2462,320.04,1567555240],...}
+
 --- ...
 
 ## Road network visualization
