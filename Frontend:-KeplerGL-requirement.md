@@ -13,7 +13,7 @@ To be able to **dynamically visualize routes via KeplerGL functionality** we nee
 
 {"type":"Feature","geometry":{"type":"LineString","coordinates":[[145.0965,-37.9688,121.92,1567557180],[145.0938,-37.9596,213.36,1567557200],[145.0831,-37.9574,327.66,1567557220],[145.0749,-37.9642,426.72,1567557240],[145.0738,-37.9734,548.64,1567557260],[145.0769,-37.9829,640.08,1567557280],[145.0812,-37.9934,693.42,1567557300],...}
 
-The format as follows: **[longitude, latitude, elevation, timestamp]. ** ([source](https://tools.ietf.org/html/rfc7946#section-3.1.1))
+The format as follows: **[longitude, latitude, elevation, timestamp].** ([source](https://tools.ietf.org/html/rfc7946#section-3.1.1))
 
 Elevation can be set to zero (assumed at the moment).
 
