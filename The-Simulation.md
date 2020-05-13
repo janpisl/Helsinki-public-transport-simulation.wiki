@@ -1,4 +1,19 @@
+![Simulation chart](https://user-images.githubusercontent.com/63808731/81852495-ca816500-9563-11ea-94d7-c454207d5478.png)
 
+# Data
+## Agent initialization
+The used initial data depends on the agent type.
+### Public transport agents
+For public transport agents the data is extracted from gtfs-package hosted by HSL. One call of data fetching functions collects the needed information for one calendar day (current day by default) into two separate dataframes: routes and schedules. Routes are collected from shapes.txt file of the package. For schedules three datatables are combined:
+* trips.txt for daily timetable
+* calendar.txt for defining on which dates the route is operated
+* routes.txt for defining which vehicle type (tram, metro...) operates this route
+
+Processed route dataframe contains only route geometries. Schedule dataframe contains departure times and [vehicle types](https://developers.google.com/transit/gtfs/reference/extended-route-types). The data can be connected by common shape id.
+### Other vehicles
+
+
+## Environment initialization
 
 
 # Concept A
