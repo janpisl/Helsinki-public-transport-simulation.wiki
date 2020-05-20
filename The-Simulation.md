@@ -23,7 +23,7 @@ A problem of using time as input for modelling is the fact that time does not ca
 ![Effect of time](https://user-images.githubusercontent.com/63808731/82438281-744f7d00-9aa1-11ea-9a76-c7ed3322eb89.png)
 
 ## Traffic network density
-
+![Effect of network density](https://user-images.githubusercontent.com/63808731/82440802-977c2b80-9aa5-11ea-99c8-8539fd44c0eb.png)
 
 
 # Concept A
