@@ -10,10 +10,19 @@ For public transport agents the data is extracted from gtfs-package hosted by HS
 * routes.txt for defining which vehicle type (tram, metro...) operates this route
 
 Processed route dataframe contains only route geometries. Schedule dataframe contains departure times and [vehicle types](https://developers.google.com/transit/gtfs/reference/extended-route-types). The data can be connected by common shape id.
-### Other vehicles
 
 
 ## Environment initialization
+
+# Congestion model
+The congestion model estimates the speed of congested traffic flow from time of day and traffic network density. The idea of tracking these variables is that the congestion is caused by commution traffic, and traffic must slow down in node locations where vehicles meet. The effects of different factors are multiplied together to form the overall estimate. The estimated congested speeds are basically used as a attribute of the environment.
+
+## Time of day
+The traffic status at different time of a day is modelled using the volume-to-capacity ratio changes along day. 
+A problem of using time as input for modelling is the fact that time does not cause congestation but the interaction between vehicles. However, as the computation is done using 
+
+## Traffic network density
+
 
 
 # Concept A
