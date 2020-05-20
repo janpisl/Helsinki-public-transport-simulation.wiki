@@ -20,6 +20,7 @@ The congestion model estimates the speed of congested traffic flow from time of 
 ## Time of day
 The traffic status at different time of a day is modelled using the volume-to-capacity ratio changes along day. 
 A problem of using time as input for modelling is the fact that time does not cause congestation but the interaction between vehicles. However, as the computation is done using 
+![Effect of time](https://user-images.githubusercontent.com/63808731/82438281-744f7d00-9aa1-11ea-9a76-c7ed3322eb89.png)
 
 ## Traffic network density
 
