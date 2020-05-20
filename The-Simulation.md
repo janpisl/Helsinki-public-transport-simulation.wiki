@@ -19,11 +19,14 @@ The congestion model estimates the speed of congested traffic flow from time of 
 
 ## Time of day
 The traffic status at different time of a day is modelled using the volume-to-capacity ratio changes along day. 
-A problem of using time as input for modelling is the fact that time does not cause congestation but the interaction between vehicles. However, as the computation is done using 
+A problem of using time as input for modelling is the fact that time does not cause congestation but the interaction between vehicles. However, as the computation is done indirectly by estimating restricted speed from current volume to capacity status, the simulation could be changed relatively easily to take account the modelled traffic load instead of time (although this approach would still miss the direct interaction between agents). The actual mathematical functions used are represented in the figure below. The development of VC-ratio is inspired by model results described in one [OECD report](https://www.itf-oecd.org/sites/default/files/docs/shared-mobility-simulations-helsinki.pdf)(pp. 59, fig. 24).
 ![Effect of time](https://user-images.githubusercontent.com/63808731/82438281-744f7d00-9aa1-11ea-9a76-c7ed3322eb89.png)
 
 ## Traffic network density
-![Effect of network density](https://user-images.githubusercontent.com/63808731/82440802-977c2b80-9aa5-11ea-99c8-8539fd44c0eb.png)
+For estimating traffic network density, the number of unique elements in digiroad dataset is used. One problem of this approach is that the intersections itself do not cause congestation, but the interaction between vehicles in them. The model does not make any difference if a vehicle is leaving or arriving an area with multiple intersections (many road segments), but the speed is restricted in both cases. The effect of the number of elements is represented in the figure below.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/63808731/82440802-977c2b80-9aa5-11ea-99c8-8539fd44c0eb.png">
+</p>
 
 
 # Concept A
