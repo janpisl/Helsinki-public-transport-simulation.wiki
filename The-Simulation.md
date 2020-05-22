@@ -1,13 +1,14 @@
 # General description of the project
 In general, the simulation tries to predict the effects of congestion to bus network along one day. The produced result shows the movement of each bus from the starting location to the end stop, so it can be easily visualized the locations where the congestation effects the most to the network.
 
+The simulation has been made having ABM approach, but as the model only contains public transport agents those lack interaction between each other (because there are no implemented rules for agent interaction and the agents most probably do not encounter each other in meaningful measures), the model has more MSM approach to the problem.
+
 
 ![Simulation chart](https://user-images.githubusercontent.com/63808731/82662855-4734d300-9c37-11ea-93ec-941ef54df215.png)
 
 # Data
-## Agent initialization
-The used initial data depends on the agent type.
-### Public transport agents
+
+## Public transport agents
 For public transport agents the data is extracted from gtfs-package hosted by HSL. One call of data fetching functions collects the needed information for one calendar day (current day by default) into two separate dataframes: routes and schedules. Routes are collected from shapes.txt file of the package. For schedules three datatables are combined:
 * trips.txt for daily timetable
 * calendar.txt for defining on which dates the route is operated
@@ -17,6 +18,7 @@ Processed route dataframe contains only route geometries. Schedule dataframe con
 
 
 ## Environment initialization
+The environment in this context are the external restrictions for agent's movement on its path. In our implementation these are two variables: speed limit and congestion status. These are used to calculate the actual speed of an agent along its path. No actual data structure is maintained during the simulation to hold the environment, but speed limits are read from digiroad data file, and the congestion model is implemented in the simulation as discussed in the next chapter.
 
 # Congestion model
 The congestion model estimates the speed of congested traffic flow from time of day and traffic network density. The idea of tracking these variables is that the congestion is caused by commution traffic, and traffic must slow down in node locations where vehicles meet. The effects of different factors are multiplied together to form the overall estimate. The estimated congested speeds are basically used as a attribute of the environment.
