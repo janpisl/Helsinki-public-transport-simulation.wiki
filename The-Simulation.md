@@ -1,4 +1,8 @@
-![Simulation chart](https://user-images.githubusercontent.com/63808731/81852495-ca816500-9563-11ea-94d7-c454207d5478.png)
+# General description of the project
+In general, the simulation tries to predict the effects of congestion to bus network along one day. The produced result shows the movement of each bus from the starting location to the end stop, so it can be easily visualized the locations where the congestation effects the most to the network.
+
+
+![Simulation chart](https://user-images.githubusercontent.com/63808731/82662855-4734d300-9c37-11ea-93ec-941ef54df215.png)
 
 # Data
 ## Agent initialization
