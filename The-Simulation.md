@@ -4,7 +4,7 @@ In general, the simulation tries to predict the effects of congestion to bus net
 The simulation has been made having ABM approach, but as the model only contains public transport agents those lack interaction between each other (because there are no implemented rules for agent interaction and the agents most probably do not encounter each other in meaningful measures), the model has more MSM approach to the problem.
 
 
-![Simulation chart](https://user-images.githubusercontent.com/63808731/82662855-4734d300-9c37-11ea-93ec-941ef54df215.png)
+![Simulation chart](https://user-images.githubusercontent.com/63808731/82981886-a313a900-9ff5-11ea-9760-1604dfb8cb7d.png)
 
 # Data
 
