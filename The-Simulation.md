@@ -34,27 +34,30 @@ For estimating traffic network density, the number of unique elements in digiroa
 <img src="https://user-images.githubusercontent.com/63808731/82440802-977c2b80-9aa5-11ea-99c8-8539fd44c0eb.png">
 </p>
 
+# The simulation
 
-# Concept A
+One simulation step corresponds to constant change of time in reality. At each time tick the movement of agents is estimated as described in the subchapter below. Basically, the simulation tries to estimate how environment (speed limits, congestion) affect to the movement on the agents route.
+
+## Initialization
+
+In the initialization phase of the simulation, agent objects are created from the route and schedule data described earlier. All individual objects have
+
+* Starting point (the beginning of their route)
+* Departure time
+* Assigned route
+* Agent type (Only bus objects are implemented now)
+
+During the simulation agents are stored in one dataframe, where the time tick function is called for each object one by one.
+
+## Time tick
+![tick diagram](https://user-images.githubusercontent.com/63808731/82989065-c42ec680-a002-11ea-9c05-dc7c0f52b27a.png)
+
+If a agent reaches the endpoint of the route assigned to it, the agent is removed from the simulation.
+
+# Output
+
+Processing writes the simulation result into a geopackage file. The file contains 
 
 
-
-1. Make a series of 'travelability' vector layers (polygons (or raster))
-    - buffer x meters around traffic lights
-    - buffer x meters around bus stops along the route
-    - buffer x meters around roads
-    - buffer x meters around other vehicles? Maybe as a later feature
-    - someting with congestions data?
-2. Get vehicle current position (single point)
-    - first position can be from real-time api
-3. Make point-in-polygon check for the vehicle for each travelavility layer
-    - eg. geopandas `geometry.iswithin(point, polygons)`
-    - if travelability is a raster layer, check pixel value
-    - get the travel slowness based on the travelability of the polygons that we are inside of
-4. estimate travel distance within N unit of time.
-5. get the route geometry (linestirng)
-6. calculate next position given the current position and the route geometry
-    - probably some "distance along line" function
-7. Goto 3
 
 
