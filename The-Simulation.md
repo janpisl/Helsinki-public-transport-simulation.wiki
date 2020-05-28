@@ -52,7 +52,15 @@ During the simulation agents are stored in one dataframe, where the time tick fu
 ## Time tick
 ![tick diagram](https://user-images.githubusercontent.com/63808731/82989065-c42ec680-a002-11ea-9c05-dc7c0f52b27a.png)
 
-If a agent reaches the endpoint of the route assigned to it, the agent is removed from the simulation.
+The simulation is advanced with time ticks of a certain length. At each time tick, the agent checks the speed limit at its current position, corrects its value according to congestion model and finally updates its speed property. Then the distance that the agent can travel along its assigned route during time tick with certain speed is calculated. From there a point at the specified distance along the agent’s route is computed and used to update the agent’s current location property.
+
+If an agent reaches the endpoint of the route assigned to it, the agent is removed from the simulation.
+
+## Interaction between agents and the environment
+
+The interaction between agents and the environment in our solution is realised during checking speed limit for agents. In our application, each agent has a speed property. A speed value is calculated at every simulation tick from speed limit at the current agent’s location and corrected by congestion level dependent on the time of day and number of road elements surrounding the agent (more detailed information in the congestion model section). Speed limit value at a location is read from road network vector dataset provided by the user to the application. In our example case, we use the speed limit layer from digiroad dataset clipped to the extent of our simulation and saved as GEOJSON file.
+
+In our simulation, we calculate a buffer with a default value of 100m around the input location. Next, we read road Linestrings within the buffer to geopandas data frame. For the purpose of calculating congestion at given place, we check the number of road elements that are in the buffer. Then, the distances between the input location and each road segment in the data frame are computed. The road segment with the shortest distance is selected. We check the speed limit value of this road element and return it together with the number of road elements in the buffer.
 
 # Output
 
